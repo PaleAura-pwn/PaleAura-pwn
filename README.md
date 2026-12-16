@@ -1,4 +1,4 @@
-# <div align="center"><img src="https://media3.giphy.com/media/l4FGr7tMjH3ajuwy4/giphy.gif" width="4%"> Afan ∴ pale [blue](https://github.com/PaleAura-git) dot, pale aura <img src="https://media3.giphy.com/media/l4FGr7tMjH3ajuwy4/giphy.gif" width="4%"></div>
+# <div align="center"><img src="https://media3.giphy.com/media/l4FGr7tMjH3ajuwy4/giphy.gif" width="4%"> Afan ∴ pale [blue](https://github.com/PaleAura-pwn) dot, pale aura <img src="https://media3.giphy.com/media/l4FGr7tMjH3ajuwy4/giphy.gif" width="4%"></div>
 
 <br>
 
