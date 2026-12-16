@@ -18,7 +18,7 @@
 <br><br>
 
 <kbd>
-&nbsp; &nbsp; &nbsp; &nbsp; ■ AI/ML ■ Cybersecurity ■ &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; ■ AI/ML ■ Cybersecurity ■ Aerospace ■ &nbsp; &nbsp; &nbsp; &nbsp;
 </kbd>
 
 <br><br>
