@@ -1,6 +1,8 @@
-# <div align="center"><img src="https://media3.giphy.com/media/l4FGr7tMjH3ajuwy4/giphy.gif" width="4%"> Welcome to [PaleAura's](https://github.com/PaleAura-git) github page <img src="https://media3.giphy.com/media/l4FGr7tMjH3ajuwy4/giphy.gif" width="4%"></div>
+# <div align="center"><img src="https://media3.giphy.com/media/l4FGr7tMjH3ajuwy4/giphy.gif" width="4%"> Afan ∴ pale [blue](https://github.com/PaleAura-git) dot, pale aura <img src="https://media3.giphy.com/media/l4FGr7tMjH3ajuwy4/giphy.gif" width="4%"></div>
 
 <br>
+
+
 
 <p align="center">
 ✦ Lanyard collector ✦
