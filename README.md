@@ -23,7 +23,7 @@
 
 <br><br>
 
-<p>▮ if it's cool enough I'll figure out how it works ▮</p>
+<p>▮ rocket science, occasionally ▮</p>
 
 <br>
 
